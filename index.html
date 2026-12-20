@@ -594,6 +594,23 @@ label.check.bad{border-color:#DC2626;box-shadow:0 0 0 4px #FEE2E2}
   .hvid{order:3}
   .hpills li{padding:7px 13px 7px 10px;font-size:13px}
 }
+/* section photos, alternating like a feature tour */
+.feats{display:grid;gap:72px}
+.frow{display:grid;grid-template-columns:1.08fr 1fr;gap:56px;align-items:center}
+.frow.flip .fmedia{order:2}
+.fmedia picture,.teamphoto picture,.whophoto picture{display:block}
+.fmedia img,.teamphoto img,.whophoto img{display:block;width:100%;height:auto;border-radius:22px;box-shadow:0 18px 40px rgba(17,17,17,.10)}
+.fmedia{background:var(--blue-s);border-radius:28px;padding:18px}
+.fmedia img{border-radius:16px;box-shadow:none}
+.ftext h3{font-size:clamp(24px,2.4vw,32px);margin:12px 0 20px;letter-spacing:-.02em}
+.teamphoto,.whophoto{margin:0 auto 28px;max-width:880px}
+.whophoto{max-width:760px}
+@media(max-width:960px){
+  .feats{gap:48px}
+  .frow{grid-template-columns:1fr;gap:22px}
+  .frow.flip .fmedia{order:0}
+  .fmedia{padding:10px;border-radius:22px}
+}
 </style>
 
 </head>
@@ -864,7 +881,7 @@ label.check.bad{border-color:#DC2626;box-shadow:0 0 0 4px #FEE2E2}
         </ul>
       </div>
       <div class="mockwrap">
-        <img src="assets/dfy-outcome.jpg" alt="A therapist in a focused one-on-one video conversation" width="1200" height="800" loading="lazy">
+        <picture><source type="image/webp" srcset="assets/flowly-cro-1200.webp 1200w"><img src="assets/flowly-cro-1200.jpg" srcset="assets/flowly-cro-1200.jpg 1200w, assets/flowly-cro-2000.jpg 2000w" sizes="(max-width: 960px) 92vw, 600px" alt="A marketing analyst reviewing funnel and conversion charts on a large monitor" width="2000" height="1500" loading="lazy" decoding="async"></picture>
       </div>
     </div>
 
@@ -905,31 +922,63 @@ label.check.bad{border-color:#DC2626;box-shadow:0 0 0 4px #FEE2E2}
       <h2>Your marketing, handled from start to finish.</h2>
       <p class="lead">We become your marketing team. Here is what that covers.</p>
     </div>
-    <div class="svc">
-      <div class="svc-col">
-        <h3><span class="bi"><svg class="ic"><use href="#i-compass"/></svg></span>Plan and brand</h3>
-        <ul>
-          <li><b>Branding</b><span>Your look and voice, kept consistent everywhere.</span></li>
-          <li><b>PDF building</b><span>Guides and lead magnets designed for you.</span></li>
-          <li><b>Ad copy</b><span>Words that sound like you and speak to the right people.</span></li>
-        </ul>
+    <div class="feats">
+    <div class="frow">
+      <div class="fmedia"><picture><source type="image/webp" srcset="assets/flowly-branding-1200.webp 1200w"><img src="assets/flowly-branding-1200.jpg" srcset="assets/flowly-branding-1200.jpg 1200w, assets/flowly-branding-2000.jpg 2000w" sizes="(max-width: 960px) 92vw, 600px" alt="A brand designer reviewing a blue brand identity board on a large monitor" width="2000" height="1333" loading="lazy" decoding="async"></picture></div>
+      <div class="ftext">
+        <span class="eyebrow">Plan and brand</span>
+        <h3>Look and sound like you, everywhere.</h3>
+        <ul class="jlist"><li><b>Branding</b><span>Your look and voice, kept consistent everywhere.</span></li><li><b>Ad copy</b><span>Words that sound like you and speak to the right people.</span></li></ul>
       </div>
-      <div class="svc-col">
-        <h3><span class="bi"><svg class="ic"><use href="#i-rocket"/></svg></span>Build and launch</h3>
-        <ul>
-          <li><b>Webinars</b><span>Webinar pages and funnels, set up and run.</span></li>
-          <li><b>Quiz funnels</b><span>Quizzes that match each person to the right offer.</span></li>
-          <li><b>Video editing</b><span>Your videos cut and polished for ads and pages.</span></li>
-        </ul>
+    </div>
+    <div class="frow flip">
+      <div class="fmedia"><picture><source type="image/webp" srcset="assets/flowly-pdf-1200.webp 1200w"><img src="assets/flowly-pdf-1200.jpg" srcset="assets/flowly-pdf-1200.jpg 1200w, assets/flowly-pdf-2000.jpg 2000w" sizes="(max-width: 960px) 92vw, 600px" alt="A designer laying out the printed pages of a guide on a desk" width="2000" height="1333" loading="lazy" decoding="async"></picture></div>
+      <div class="ftext">
+        <span class="eyebrow">Plan and brand</span>
+        <h3>Guides and lead magnets, designed for you.</h3>
+        <ul class="jlist"><li><b>PDF building</b><span>Guides and lead magnets designed for you.</span></li></ul>
       </div>
-      <div class="svc-col">
-        <h3><span class="bi"><svg class="ic"><use href="#i-repeat"/></svg></span>Run and improve</h3>
-        <ul>
-          <li><b>Ads</b><span>Campaigns set up and managed for you.</span></li>
-          <li><b>Publishing and managing</b><span>Pages, content, and campaigns kept live and up to date.</span></li>
-          <li><b>CRO and funnel optimization</b><span>Conversion rate optimization, so more visitors become leads and calls.</span></li>
-        </ul>
+    </div>
+    <div class="frow">
+      <div class="fmedia"><picture><source type="image/webp" srcset="assets/flowly-webinar-1200.webp 1200w"><img src="assets/flowly-webinar-1200.jpg" srcset="assets/flowly-webinar-1200.jpg 1200w, assets/flowly-webinar-2000.jpg 2000w" sizes="(max-width: 960px) 92vw, 600px" alt="A coach presenting a live online webinar to camera from a bright studio" width="2000" height="1333" loading="lazy" decoding="async"></picture></div>
+      <div class="ftext">
+        <span class="eyebrow">Build and launch</span>
+        <h3>Webinars that bring people closer to booking.</h3>
+        <ul class="jlist"><li><b>Webinars</b><span>Webinar pages and funnels, set up and run.</span></li></ul>
       </div>
+    </div>
+    <div class="frow flip">
+      <div class="fmedia"><picture><source type="image/webp" srcset="assets/flowly-quiz-1200.webp 1200w"><img src="assets/flowly-quiz-1200.jpg" srcset="assets/flowly-quiz-1200.jpg 1200w, assets/flowly-quiz-2000.jpg 2000w" sizes="(max-width: 960px) 92vw, 600px" alt="A woman answering a short quiz on her phone while sitting on a sofa" width="2000" height="1333" loading="lazy" decoding="async"></picture></div>
+      <div class="ftext">
+        <span class="eyebrow">Build and launch</span>
+        <h3>Quizzes your audience actually wants to take.</h3>
+        <ul class="jlist"><li><b>Quiz funnels</b><span>Quizzes that match each person to the right offer.</span></li></ul>
+      </div>
+    </div>
+    <div class="frow">
+      <div class="fmedia"><picture><source type="image/webp" srcset="assets/flowly-video-1200.webp 1200w"><img src="assets/flowly-video-1200.jpg" srcset="assets/flowly-video-1200.jpg 1200w, assets/flowly-video-2000.jpg 2000w" sizes="(max-width: 960px) 92vw, 600px" alt="A video editor cutting a coach&#39;s talking-head video on an editing timeline" width="2000" height="1500" loading="lazy" decoding="async"></picture></div>
+      <div class="ftext">
+        <span class="eyebrow">Build and launch</span>
+        <h3>Your videos, cut and polished.</h3>
+        <ul class="jlist"><li><b>Video editing</b><span>Your videos cut and polished for ads and pages.</span></li></ul>
+      </div>
+    </div>
+    <div class="frow flip">
+      <div class="fmedia"><picture><source type="image/webp" srcset="assets/flowly-ads-1200.webp 1200w"><img src="assets/flowly-ads-1200.jpg" srcset="assets/flowly-ads-1200.jpg 1200w, assets/flowly-ads-2000.jpg 2000w" sizes="(max-width: 960px) 92vw, 600px" alt="A marketer reviewing social media ad creatives on a monitor and phone" width="2000" height="1500" loading="lazy" decoding="async"></picture></div>
+      <div class="ftext">
+        <span class="eyebrow">Run and improve</span>
+        <h3>Ads that reach the right people.</h3>
+        <ul class="jlist"><li><b>Ads</b><span>Campaigns set up and managed for you.</span></li></ul>
+      </div>
+    </div>
+    <div class="frow">
+      <div class="fmedia"><picture><source type="image/webp" srcset="assets/flowly-publishing-1200.webp 1200w"><img src="assets/flowly-publishing-1200.jpg" srcset="assets/flowly-publishing-1200.jpg 1200w, assets/flowly-publishing-2000.jpg 2000w" sizes="(max-width: 960px) 92vw, 600px" alt="A social media manager scheduling posts from a content calendar on a laptop and phone" width="2000" height="1500" loading="lazy" decoding="async"></picture></div>
+      <div class="ftext">
+        <span class="eyebrow">Run and improve</span>
+        <h3>Everything kept live and up to date.</h3>
+        <ul class="jlist"><li><b>Publishing and managing</b><span>Pages, content, and campaigns kept live and up to date.</span></li><li><b>CRO and funnel optimization</b><span>Conversion rate optimization, so more visitors become leads and calls.</span></li></ul>
+      </div>
+    </div>
     </div>
     <div class="cta-row"><div class="cta-stack mid">
       <a class="btn btn-primary btn-lg" href="#quiz" data-cta="services">See If You Qualify <svg class="ic"><use href="#i-arrow"/></svg></a>
@@ -981,6 +1030,7 @@ label.check.bad{border-color:#DC2626;box-shadow:0 0 0 4px #FEE2E2}
       <h2>Meet your marketing team</h2>
       <p class="lead">Real people who plan, build, and improve your marketing every month.</p>
     </div>
+    <figure class="teamphoto"><picture><source type="image/webp" srcset="assets/flowly-team-1200.webp 1200w"><img src="assets/flowly-team-1200.jpg" srcset="assets/flowly-team-1200.jpg 1200w, assets/flowly-team-2000.jpg 2000w" sizes="(max-width: 960px) 92vw, 600px" alt="A marketing team working together around a table with laptops in a bright office" width="2000" height="1333" loading="lazy" decoding="async"></picture></figure>
     <div class="team">
       <!-- TODO(Zeeshan): add real headshots and one-line bios. Replace each .avatar with <img src="assets/yourphoto.jpg" width="68" height="68" class="avatar">. -->
       <div class="person"><div class="avatar" aria-hidden="true">ZJ</div><div><b>Zeeshan Jillani</b><span>Co-founder, FlowlyOS</span></div></div>
@@ -1004,6 +1054,7 @@ label.check.bad{border-color:#DC2626;box-shadow:0 0 0 4px #FEE2E2}
       <span class="eyebrow">Who it's for</span>
       <h2>Is this right for you?</h2>
     </div>
+    <figure class="whophoto"><picture><source type="image/webp" srcset="assets/flowly-coach-1200.webp 1200w"><img src="assets/flowly-coach-1200.jpg" srcset="assets/flowly-coach-1200.jpg 1200w, assets/flowly-coach-2000.jpg 2000w" sizes="(max-width: 960px) 92vw, 600px" alt="A coach wearing a headset on a video call with a client, taking notes" width="2000" height="1500" loading="lazy" decoding="async"></picture></figure>
     <div class="who">
       <div class="panel yes">
         <h3><span class="tag"><svg class="ic"><use href="#i-check"/></svg></span>Built for you if</h3>

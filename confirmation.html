@@ -409,6 +409,11 @@ label.check.bad{border-color:#DC2626;box-shadow:0 0 0 4px #FEE2E2}
   .inc{grid-template-columns:1fr}
   .vsl.fold{max-width:none}
 }
+
+/* trust strip */
+.tstrip{list-style:none;margin:18px auto 0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:8px;max-width:900px}
+.tstrip li{display:inline-flex;align-items:center;gap:7px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 13px;font-size:13.5px;font-weight:500;color:var(--ink)}
+.tstrip li .ic{color:var(--blue-d);font-size:16px}
 </style>
 </head>
 <body>
@@ -460,7 +465,12 @@ label.check.bad{border-color:#DC2626;box-shadow:0 0 0 4px #FEE2E2}
     <h1 id="greet">Almost done. <span class="blue">Watch this, then book.</span></h1>
     <p class="lead">This short video covers what happens on your call.</p>
     <div class="notice" id="deliv" hidden style="max-width:760px;margin:0 auto 16px;text-align:left"></div>
-    <div class="cgrid2">
+        <ul class="tstrip" aria-label="Why FlowlyOS">
+      <li><svg class="ic"><use href="#i-shield"/></svg>Done for you, built and run by our team</li>
+      <li><svg class="ic"><use href="#i-check"/></svg>You keep your brand, list, and clients</li>
+      <li><svg class="ic"><use href="#i-layers"/></svg>Built on FlowlyOS</li>
+    </ul>
+<div class="cgrid2">
       <div class="gv"><div class="vsl" id="cvslWrap">
   <div class="vsl-in">
     <video id="cvsl" controls playsinline preload="metadata" poster="assets/poster-boy-confirm.jpg" width="1280" height="720">

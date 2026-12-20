@@ -584,6 +584,16 @@ label.check.bad{border-color:#DC2626;box-shadow:0 0 0 4px #FEE2E2}
 .gseal{display:inline-grid;place-items:center;width:64px;height:64px;border-radius:50%;background:#2563EB;color:#fff;font-size:30px;margin-bottom:16px}
 .guar h2{margin-top:10px}
 @media(max-width:600px){.guar{padding:32px 18px}}
+/* hero trust badges: compact pills */
+.hpills{grid-column:1 / -1;list-style:none;margin:6px 0 0;padding:16px 0 0;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.hpills li{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1.5px solid #BFDBFE;border-radius:999px;padding:8px 16px 8px 12px;font-size:14px;font-weight:600;color:var(--ink);line-height:1.25;box-shadow:0 1px 2px rgba(37,99,235,.06)}
+.hpills li .ic{flex:none;width:18px;height:18px;color:#2563EB}
+@media(max-width:960px){
+  .shero-grid{gap:18px}
+  .hpills{order:2;margin:0;padding:0;border-top:0;gap:8px}
+  .hvid{order:3}
+  .hpills li{padding:7px 13px 7px 10px;font-size:13px}
+}
 </style>
 
 </head>
@@ -675,22 +685,15 @@ label.check.bad{border-color:#DC2626;box-shadow:0 0 0 4px #FEE2E2}
         </div>
       </div>
     </div>
-  </div>
-</section>
-
-
-<!-- TRUST BADGES -->
-<section class="trust-row" aria-label="Why coaches and therapists trust FlowlyOS">
-  <div class="wrap">
-    <div class="tlabel">Why coaches and therapists choose FlowlyOS</div>
-    <ul class="tbadges">
-      <li class="tbadge"><span class="bi"><svg class="ic"><use href="#i-shield"/></svg></span><div><b>Your marketing team</b><span>Done for you, start to finish</span></div></li>
-      <li class="tbadge"><span class="bi"><svg class="ic"><use href="#i-check"/></svg></span><div><b>You keep what is yours</b><span>Your brand, list, and clients</span></div></li>
-      <li class="tbadge"><span class="bi"><svg class="ic"><use href="#i-layers"/></svg></span><div><b>Built on FlowlyOS</b><span>Our own platform, one team</span></div></li>
-      <li class="tbadge"><span class="bi"><svg class="ic"><use href="#i-users"/></svg></span><div><b>Made for established practices</b><span>Coaches and therapists doing $15k+ a month</span></div></li>
+    <!-- HERO TRUST BADGES -->
+    <ul class="hpills" aria-label="Why coaches and therapists trust FlowlyOS">
+      <li><svg class="ic"><use href="#i-shield"/></svg>Done for you, start to finish</li>
+      <li><svg class="ic"><use href="#i-check"/></svg>You keep your brand, list, and clients</li>
+      <li><svg class="ic"><use href="#i-layers"/></svg>Built on FlowlyOS</li>
     </ul>
   </div>
 </section>
+
 
 <!-- PROOF CARD -->
 <section id="results" style="padding-top:8px">

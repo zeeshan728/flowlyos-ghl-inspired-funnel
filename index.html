@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>FlowlyOS | Done-For-You Quiz Funnels for Coaches and Therapists</title>
-<meta name="description" content="We build and run your quiz funnels. You keep your clients. Done for you, $5,000-$8,000/mo.">
+<title>FlowlyOS | Your Done-For-You Marketing Team for Coaches and Therapists</title>
+<meta name="description" content="We become your marketing team. Webinars, quiz funnels, ads, video editing, and optimization, done for you. $5,000-$8,000/mo.">
 <meta name="robots" content="noindex, nofollow">
 <meta property="og:type" content="website">
-<meta property="og:title" content="FlowlyOS | Done-For-You Quiz Funnels for Coaches and Therapists">
-<meta property="og:description" content="We build and run your quiz funnels. You keep your clients. Done for you, $5,000-$8,000/mo.">
+<meta property="og:title" content="FlowlyOS | Your Done-For-You Marketing Team for Coaches and Therapists">
+<meta property="og:description" content="We become your marketing team. Webinars, quiz funnels, ads, video editing, and optimization, done for you. $5,000-$8,000/mo.">
 <!-- TODO: after deploying, change og:image to the full https URL of assets/og-image.jpg (social sites need an absolute URL). -->
 <meta property="og:image" content="assets/og-image.jpg">
 <meta property="og:image:width" content="1200">
@@ -565,6 +565,21 @@ label.check.bad{border-color:#DC2626;box-shadow:0 0 0 4px #FEE2E2}
   .tbadges{grid-template-columns:1fr}
   .tbadge{padding:12px 14px}
 }
+
+/* services + commitment */
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.svc-col{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px 24px;box-shadow:0 1px 2px rgba(17,17,17,.04)}
+.svc-col h3{display:flex;align-items:center;gap:12px;font-size:19px;margin-bottom:18px}
+.bi{flex:none;width:40px;height:40px;border-radius:12px;background:var(--blue-s);color:var(--blue-d);display:grid;place-items:center;font-size:20px}
+.svc-col ul{list-style:none;margin:0;padding:0;display:grid;gap:16px}
+.svc-col li{padding-left:16px;border-left:3px solid var(--blue-s2)}
+.svc-col li b{display:block;color:var(--ink);font-size:16px;font-weight:600}
+.svc-col li span{display:block;color:var(--muted);font-size:15px;line-height:1.4;margin-top:2px}
+.commit{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.citem{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px 24px}
+.citem h3{font-size:19px;margin:14px 0 8px}
+.citem p{color:var(--muted);font-size:16px}
+@media(max-width:960px){.svc,.commit{grid-template-columns:1fr}}
 </style>
 
 </head>
@@ -628,12 +643,12 @@ label.check.bad{border-color:#DC2626;box-shadow:0 0 0 4px #FEE2E2}
   <div class="wrap shero-grid">
     <div class="hcopy">
       <span class="eyebrow">For established coaches and therapists</span>
-      <h1>Get more booked calls from the audience you <span class="blue">already have.</span></h1>
-      <p class="lead">We build and run your quiz funnels for you. You keep coaching. We handle the marketing.</p>
+      <h1>We become your <span class="blue">marketing team.</span></h1>
+      <p class="lead">End-to-end marketing for established coaches and therapists. You keep coaching and seeing clients. We handle the rest.</p>
       <ul class="checks">
-        <li><svg class="ic"><use href="#i-check"/></svg>A quiz funnel built in your voice, done for you</li>
-        <li><svg class="ic"><use href="#i-check"/></svg>Email and SMS follow-up that fits each quiz result</li>
-        <li><svg class="ic"><use href="#i-check"/></svg>Tracking and monthly fixes, handled by our team</li>
+        <li><svg class="ic"><use href="#i-check"/></svg>Webinars, quiz funnels, PDFs, and branding, built in your voice</li>
+        <li><svg class="ic"><use href="#i-check"/></svg>Ads, ad copy, video editing, and publishing, handled for you</li>
+        <li><svg class="ic"><use href="#i-check"/></svg>Managing, CRO, and funnel optimization, every month</li>
       </ul>
       <div class="cta-stack">
         <a class="btn btn-primary btn-lg" href="#quiz" data-cta="hero">See If You Qualify <svg class="ic"><use href="#i-arrow"/></svg></a>
@@ -665,7 +680,7 @@ label.check.bad{border-color:#DC2626;box-shadow:0 0 0 4px #FEE2E2}
   <div class="wrap">
     <div class="tlabel">Why coaches and therapists choose FlowlyOS</div>
     <ul class="tbadges">
-      <li class="tbadge"><span class="bi"><svg class="ic"><use href="#i-shield"/></svg></span><div><b>Done for you</b><span>Built and run by our team</span></div></li>
+      <li class="tbadge"><span class="bi"><svg class="ic"><use href="#i-shield"/></svg></span><div><b>Your marketing team</b><span>Done for you, start to finish</span></div></li>
       <li class="tbadge"><span class="bi"><svg class="ic"><use href="#i-check"/></svg></span><div><b>You keep what is yours</b><span>Your brand, list, and clients</span></div></li>
       <li class="tbadge"><span class="bi"><svg class="ic"><use href="#i-layers"/></svg></span><div><b>Built on FlowlyOS</b><span>Our own platform, one team</span></div></li>
       <li class="tbadge"><span class="bi"><svg class="ic"><use href="#i-users"/></svg></span><div><b>Made for established practices</b><span>Coaches and therapists doing $15k+ a month</span></div></li>
@@ -720,8 +735,8 @@ label.check.bad{border-color:#DC2626;box-shadow:0 0 0 4px #FEE2E2}
   <div class="wrap">
     <div class="sec-head center">
       <span class="eyebrow">Old way vs. new way</span>
-      <h2>Stop sending traffic to a PDF.</h2>
-      <p class="lead">Same audience. A better path to your calendar.</p>
+      <h2>Stop piecing your marketing together.</h2>
+      <p class="lead">Same audience. One team running the whole path to your calendar.</p>
     </div>
     <div class="cmp" role="img" aria-label="Old way: traffic, free PDF, cold email list, low show-up. FlowlyOS: traffic, 60-second quiz, smart lead routing, qualified calls and sales.">
       <div class="lane old">
@@ -758,7 +773,7 @@ label.check.bad{border-color:#DC2626;box-shadow:0 0 0 4px #FEE2E2}
     <div class="sec-head center">
       <span class="eyebrow">How it works</span>
       <h2>One team. The whole path from click to call.</h2>
-      <p class="lead">Three steps. We do the work.</p>
+      <p class="lead">Quiz funnels are one part of the work. Here is how that part runs.</p>
     </div>
 
     <div class="jrow">
@@ -875,26 +890,71 @@ label.check.bad{border-color:#DC2626;box-shadow:0 0 0 4px #FEE2E2}
   </div>
 </section>
 
+<!-- SERVICES: END TO END MARKETING -->
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="eyebrow">What we do</span>
+      <h2>Your marketing, handled from start to finish.</h2>
+      <p class="lead">We become your marketing team. Here is what that covers.</p>
+    </div>
+    <div class="svc">
+      <div class="svc-col">
+        <h3><span class="bi"><svg class="ic"><use href="#i-compass"/></svg></span>Plan and brand</h3>
+        <ul>
+          <li><b>Branding</b><span>Your look and voice, kept consistent everywhere.</span></li>
+          <li><b>PDF building</b><span>Guides and lead magnets designed for you.</span></li>
+          <li><b>Ad copy</b><span>Words that sound like you and speak to the right people.</span></li>
+        </ul>
+      </div>
+      <div class="svc-col">
+        <h3><span class="bi"><svg class="ic"><use href="#i-rocket"/></svg></span>Build and launch</h3>
+        <ul>
+          <li><b>Webinars</b><span>Webinar pages and funnels, set up and run.</span></li>
+          <li><b>Quiz funnels</b><span>Quizzes that match each person to the right offer.</span></li>
+          <li><b>Video editing</b><span>Your videos cut and polished for ads and pages.</span></li>
+        </ul>
+      </div>
+      <div class="svc-col">
+        <h3><span class="bi"><svg class="ic"><use href="#i-repeat"/></svg></span>Run and improve</h3>
+        <ul>
+          <li><b>Ads</b><span>Campaigns set up and managed for you.</span></li>
+          <li><b>Publishing and managing</b><span>Pages, content, and campaigns kept live and up to date.</span></li>
+          <li><b>CRO and funnel optimization</b><span>Conversion rate optimization, so more visitors become leads and calls.</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="cta-row"><div class="cta-stack mid">
+      <a class="btn btn-primary btn-lg" href="#quiz" data-cta="services">See If You Qualify <svg class="ic"><use href="#i-arrow"/></svg></a>
+      <span class="cta-note">Four quick questions. About a minute.</span>
+    </div></div>
+  </div>
+</section>
+
 <!-- PRICING / WHAT YOU GET -->
 <section id="pricing">
   <div class="wrap">
     <div class="sec-head center">
       <span class="eyebrow">What it costs</span>
-      <h2>One monthly fee. We do the work.</h2>
-      <p class="lead">No software plan to figure out. You get a team that builds and runs it.</p>
+      <h2>One monthly fee. Your whole marketing team.</h2>
+      <p class="lead">No software plan to figure out. You get a team that plans, builds, runs, and improves your marketing.</p>
     </div>
     <div class="plan">
       <div class="ph">
-        <span class="eyebrow">FlowlyOS Done-For-You</span>
+        <span class="eyebrow">FlowlyOS Done-For-You Marketing Team</span>
         <div class="price">$5,000-$8,000<small> /mo</small></div>
-        <p>Based on scope and number of funnels.</p>
+        <p>Based on scope and the services you need.</p>
       </div>
       <div class="pb">
         <ul>
-          <li><svg class="ic"><use href="#i-check"/></svg>Quiz funnel build, in your voice</li>
+          <li><svg class="ic"><use href="#i-check"/></svg>Webinars and quiz funnels</li>
+          <li><svg class="ic"><use href="#i-check"/></svg>PDF building and branding</li>
+          <li><svg class="ic"><use href="#i-check"/></svg>Ads and ad copy</li>
+          <li><svg class="ic"><use href="#i-check"/></svg>Video editing</li>
+          <li><svg class="ic"><use href="#i-check"/></svg>Publishing and managing</li>
           <li><svg class="ic"><use href="#i-check"/></svg>Email and SMS follow-up</li>
           <li><svg class="ic"><use href="#i-check"/></svg>Tracking and attribution setup</li>
-          <li><svg class="ic"><use href="#i-check"/></svg>Monthly optimization</li>
+          <li><svg class="ic"><use href="#i-check"/></svg>CRO and funnel optimization</li>
         </ul>
         <!-- TODO(Zeeshan): confirm term and cancellation terms in the FAQ before launch. -->
         <div class="cta-stack mid">
@@ -911,8 +971,8 @@ label.check.bad{border-color:#DC2626;box-shadow:0 0 0 4px #FEE2E2}
   <div class="wrap">
     <div class="sec-head center">
       <span class="eyebrow">Your team</span>
-      <h2>Who runs your funnel</h2>
-      <p class="lead">Real people who build and fix your funnel every month.</p>
+      <h2>Meet your marketing team</h2>
+      <p class="lead">Real people who plan, build, and improve your marketing every month.</p>
     </div>
     <div class="team">
       <!-- TODO(Zeeshan): add real headshots and one-line bios. Replace each .avatar with <img src="assets/yourphoto.jpg" width="68" height="68" class="avatar">. -->
@@ -921,7 +981,7 @@ label.check.bad{border-color:#DC2626;box-shadow:0 0 0 4px #FEE2E2}
       <div class="person"><div class="avatar" aria-hidden="true"><svg class="ic" style="font-size:26px"><use href="#i-users"/></svg></div><div><b>Your funnel team</b><span>Builders and marketers who run it daily.</span></div></div>
     </div>
     <ul class="team-points">
-      <li><svg class="ic"><use href="#i-check"/></svg>The same team builds and runs your funnel</li>
+      <li><svg class="ic"><use href="#i-check"/></svg>The same team builds and runs your marketing</li>
       <li><svg class="ic"><use href="#i-check"/></svg>Built on FlowlyOS, our own platform</li>
       <li><svg class="ic"><use href="#i-check"/></svg>You keep your brand, list, and clients</li>
     </ul>
@@ -999,6 +1059,22 @@ label.check.bad{border-color:#DC2626;box-shadow:0 0 0 4px #FEE2E2}
   </div>
 </section>
 
+<!-- OUR COMMITMENT (guarantee terms not yet set by Zeeshan; only already-stated commitments are used) -->
+<!-- TODO(Zeeshan): add the real guarantee wording here once decided. Do not add performance, refund, or timeline promises without approval. -->
+<section id="commitment" class="grey">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="eyebrow">Our commitment</span>
+      <h2>Clear from day one.</h2>
+    </div>
+    <div class="commit">
+      <div class="citem"><span class="bi"><svg class="ic"><use href="#i-doc"/></svg></span><h3>We agree on scope before work starts</h3><p>You get a clear number and a clear plan before anything begins.</p></div>
+      <div class="citem"><span class="bi"><svg class="ic"><use href="#i-shield"/></svg></span><h3>You keep your brand, list, and clients</h3><p>All three stay 100% yours.</p></div>
+      <div class="citem"><span class="bi"><svg class="ic"><use href="#i-users"/></svg></span><h3>One team, start to finish</h3><p>The same people who build your marketing keep running and improving it.</p></div>
+    </div>
+  </div>
+</section>
+
 <!-- FAQ -->
 <section id="faq">
   <div class="wrap">
@@ -1007,13 +1083,14 @@ label.check.bad{border-color:#DC2626;box-shadow:0 0 0 4px #FEE2E2}
       <h2>Quick answers.</h2>
     </div>
     <div class="faq">
-      <details><summary>What does it cost?</summary><p>$5,000-$8,000/mo, based on scope and number of funnels. We agree on a clear number with you before any work starts.</p></details>
+      <details><summary>What does it cost?</summary><p>$5,000-$8,000/mo, based on scope and the services you need. We agree on a clear number with you before any work starts.</p></details>
       <!-- TODO(Zeeshan): confirm the real term and cancellation terms below before launch. They are carried over from the v2 pages as assumptions. -->
       <details><summary>Is there a minimum term?</summary><p>No long contract. It is month to month.</p></details>
       <details><summary>What if I want to cancel?</summary><p>You can cancel any time. Your funnels, list, and data stay yours. And you pay nothing until we agree on scope together.</p></details>
-      <details><summary>How is this different from an agency?</summary><p>Most agencies send reports and use many tools. We build on FlowlyOS, our own platform, and the same team builds and fixes your funnel.</p></details>
+      <details><summary>How is this different from an agency?</summary><p>Most agencies send reports and use many tools. We become your marketing team. We build on FlowlyOS, our own platform, and the same team plans, builds, and improves your marketing.</p></details>
       <details><summary>Do I have to move off my current tools?</summary><p>We build on FlowlyOS. If you run things on GoHighLevel or other tools today, we look at what you have and agree on the move with you.</p></details>
-      <details><summary>How fast can we launch?</summary><p>Most first funnels go live in a few weeks. We give you a date once we agree on scope.</p></details>
+      <details><summary>Do you only build quiz funnels?</summary><p>No. Quiz funnels are one part of the work. We also handle webinars, PDF building, branding, ads, ad copy, video editing, publishing, managing, conversion rate optimization (CRO), and funnel optimization.</p></details>
+      <details><summary>How fast can we launch?</summary><p>We give you a clear timeline once we agree on scope.</p></details>
       <details><summary>Do I own my brand, list, and clients?</summary><p>Yes. You keep 100% of all three.</p></details>
     </div>
   </div>

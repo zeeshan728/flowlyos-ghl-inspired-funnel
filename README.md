@@ -3,7 +3,7 @@
 Built Dec 20, 2026. One funnel, no A/B split. The existing A/B folder (/workspace/flowly-ab-funnels) was not changed.
 
 ## Files
-- index.html : lander. Split hero (headline, 3 bullets, CTA, VSL), Marisa Peer proof tiles, "Sound familiar?" question band, old way vs new way, 3 step journey, DIY vs FlowlyOS table, pricing card, team, who it is for, 4 step qualification quiz, FAQ, dark closing CTA.
+- index.html : lander. Split hero (headline, 3 bullets, CTA, VSL), Marisa Peer proof tiles plus two doubt-breaker cards, "Sound familiar?" question band, old way vs new way, 3 step journey, DIY vs FlowlyOS table, 3-pillar "What we do" system, pricing card with a 3-practice monthly capacity note, team, who it is for, 4 step qualification quiz, guarantee, FAQ, dark closing CTA.
 - confirmation.html : the v2 boy confirmation page, unchanged except VARIANT and "strategy call" changed to "call" in the email fallback.
 - assets/ : logo, posters, OG image, photo.
 - videos/boy-lander-vsl.mp4 (1:31) and videos/boy-confirm-vsl.mp4 (1:20). The boy VSLs were used because the lander video is shorter (girl lander is 2:01).

@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>FlowlyOS | Your Done-For-You Marketing Team for Coaches and Therapists</title>
-<meta name="description" content="We become your marketing team. Webinars, quiz funnels, ads, video editing, and optimization, done for you. $5,000-$8,000/mo.">
+<meta name="description" content="Fire your duct-taped funnel stack. We become your marketing team and fill your calendar with qualified calls. $5,000-$8,000/mo.">
 <meta name="robots" content="noindex, nofollow">
 <meta property="og:type" content="website">
 <meta property="og:title" content="FlowlyOS | Your Done-For-You Marketing Team for Coaches and Therapists">
-<meta property="og:description" content="We become your marketing team. Webinars, quiz funnels, ads, video editing, and optimization, done for you. $5,000-$8,000/mo.">
+<meta property="og:description" content="Fire your duct-taped funnel stack. We become your marketing team and fill your calendar with qualified calls. $5,000-$8,000/mo.">
 <!-- TODO: after deploying, change og:image to the full https URL of assets/og-image.jpg (social sites need an absolute URL). -->
 <meta property="og:image" content="assets/og-image.jpg">
 <meta property="og:image:width" content="1200">
@@ -611,6 +611,36 @@ label.check.bad{border-color:#DC2626;box-shadow:0 0 0 4px #FEE2E2}
   .frow.flip .fmedia{order:0}
   .fmedia{padding:10px;border-radius:22px}
 }
+
+/* conversion copy: pillars, doubt-breakers, because notes, capacity */
+.shero .lead{max-width:540px}
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.pillar{background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:0 1px 2px rgba(17,17,17,.04);display:flex;flex-direction:column}
+.pillar .pmedia{background:var(--blue-s);aspect-ratio:16/10;overflow:hidden}
+.pillar .pmedia picture,.pillar .pmedia img{display:block;width:100%;height:100%;object-fit:cover}
+.pmedia-follow{display:grid;align-content:center;gap:10px;padding:18px 16px}
+.follow-msg{background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 12px}
+.follow-msg small{display:block;font-family:"JetBrains Mono",monospace;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--blue-d);font-weight:600}
+.follow-msg b{display:block;color:var(--ink);font-size:14px;font-weight:600;margin-top:3px;line-height:1.3}
+.follow-msg.sms{background:var(--blue-d);border-color:var(--blue-d);margin-left:18px}
+.follow-msg.sms small,.follow-msg.sms b{color:#fff}
+.follow-msg.sms small{color:#DBEAFE}
+.pillar .pbody{padding:22px 22px 26px;display:flex;flex-direction:column;gap:10px;flex:1}
+.pillar h3{font-size:20px;letter-spacing:-.02em;line-height:1.25}
+.pillar p{color:var(--muted);font-size:16px;line-height:1.5}
+.doubts{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+.doubt{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px 22px;box-shadow:0 1px 2px rgba(17,17,17,.04)}
+.doubt h3{font-size:18px;letter-spacing:-.02em;line-height:1.3;margin-bottom:10px}
+.doubt p{color:var(--muted);font-size:16px;line-height:1.5}
+.because{margin-top:18px;padding:16px 18px;background:var(--blue-s);border:1px solid var(--blue-s3);border-radius:16px;color:var(--ink);font-size:15px;line-height:1.5}
+.who-because{margin-top:16px}
+.guar .because{text-align:left;margin-top:20px}
+.capnote{margin:20px auto 0;max-width:640px;text-align:center;font-size:15px;color:var(--muted);line-height:1.5}
+.close .capnote{color:#94A3B8;margin-top:16px}
+@media(max-width:960px){
+  .pillars,.doubts{grid-template-columns:1fr}
+  .shero .lead{max-width:none}
+}
 </style>
 
 </head>
@@ -673,13 +703,13 @@ label.check.bad{border-color:#DC2626;box-shadow:0 0 0 4px #FEE2E2}
 <section class="shero">
   <div class="wrap shero-grid">
     <div class="hcopy">
-      <span class="eyebrow">For established coaches and therapists</span>
-      <h1>We become your <span class="blue">marketing team.</span></h1>
-      <p class="lead">End-to-end marketing for established coaches and therapists. You keep coaching and seeing clients. We handle the rest.</p>
+      <span class="eyebrow">For established coaches and therapists doing $15k+/mo</span>
+      <h1>Fire your duct-taped funnel stack.<br><span class="blue">We become your marketing team.</span></h1>
+      <p class="lead">Most coaches pay five tools and three freelancers to get a funnel that still sits half-broken in GoHighLevel. We replace all of it with one team and one system that fills your calendar with qualified calls, while you stay with your clients.</p>
       <ul class="checks">
-        <li><svg class="ic"><use href="#i-check"/></svg>Webinars, quiz funnels, PDFs, and branding, built in your voice</li>
-        <li><svg class="ic"><use href="#i-check"/></svg>Ads, ad copy, video editing, and publishing, handled for you</li>
-        <li><svg class="ic"><use href="#i-check"/></svg>Managing, CRO, and funnel optimization, every month</li>
+        <li><svg class="ic"><use href="#i-check"/></svg>One custom quiz funnel built in your exact voice, not a template</li>
+        <li><svg class="ic"><use href="#i-check"/></svg>Automated email and SMS follow-up matched to every lead's answers</li>
+        <li><svg class="ic"><use href="#i-check"/></svg>Monthly ads, tracking, and conversion testing run by the same team that built it</li>
       </ul>
       <div class="cta-stack">
         <a class="btn btn-primary btn-lg" href="#quiz" data-cta="hero">See If You Qualify <svg class="ic"><use href="#i-arrow"/></svg></a>
@@ -731,6 +761,16 @@ label.check.bad{border-color:#DC2626;box-shadow:0 0 0 4px #FEE2E2}
       </div>
       <p class="src">Source: Marisa Peer's FlowlyOS account. Your results will depend on your offers and traffic.</p>
       <!-- Hold until approved: do NOT name Jeffrey Allen or Napoleon Hill Institute publicly yet. -->
+    </div>
+    <div class="doubts">
+      <article class="doubt">
+        <h3>"I'm not Marisa Peer. Will this work with a smaller audience?"</h3>
+        <p>Marisa's numbers came from the same quiz-and-routing system we build for every client, just at higher ad spend. You don't need a massive brand for a 60-second fit quiz to outperform a cold PDF, because paid traffic only needs a clear offer and a fast path to a call.</p>
+      </article>
+      <article class="doubt">
+        <h3>"Will it sound like generic AI or an agency template?"</h3>
+        <p>No. Before we build a single page, we map your actual language, stories, and client objections. If it doesn't sound like you wrote it on your best day, it doesn't go live.</p>
+      </article>
     </div>
   </div>
 </section>
@@ -914,71 +954,43 @@ label.check.bad{border-color:#DC2626;box-shadow:0 0 0 4px #FEE2E2}
   </div>
 </section>
 
-<!-- SERVICES: END TO END MARKETING -->
+<!-- SERVICES: ONE CLIENT-GETTING SYSTEM -->
 <section id="services">
   <div class="wrap">
     <div class="sec-head center">
       <span class="eyebrow">What we do</span>
-      <h2>Your marketing, handled from start to finish.</h2>
-      <p class="lead">We become your marketing team. Here is what that covers.</p>
+      <h2>One complete client-getting system, not an agency menu.</h2>
+      <p class="lead">We don't throw ten disconnected services at you. Everything we build serves one job: turning cold clicks into booked, qualified calls on your calendar.</p>
     </div>
-    <div class="feats">
-    <div class="frow">
-      <div class="fmedia"><picture><source type="image/webp" srcset="assets/flowly-branding-1200.webp 1200w"><img src="assets/flowly-branding-1200.jpg" srcset="assets/flowly-branding-1200.jpg 1200w, assets/flowly-branding-2000.jpg 2000w" sizes="(max-width: 960px) 92vw, 600px" alt="A brand designer reviewing a blue brand identity board on a large monitor" width="2000" height="1333" loading="lazy" decoding="async"></picture></div>
-      <div class="ftext">
-        <span class="eyebrow">Plan and brand</span>
-        <h3>Look and sound like you, everywhere.</h3>
-        <ul class="jlist"><li><b>Branding</b><span>Your look and voice, kept consistent everywhere.</span></li><li><b>Ad copy</b><span>Words that sound like you and speak to the right people.</span></li></ul>
-      </div>
-    </div>
-    <div class="frow flip">
-      <div class="fmedia"><picture><source type="image/webp" srcset="assets/flowly-pdf-1200.webp 1200w"><img src="assets/flowly-pdf-1200.jpg" srcset="assets/flowly-pdf-1200.jpg 1200w, assets/flowly-pdf-2000.jpg 2000w" sizes="(max-width: 960px) 92vw, 600px" alt="A designer laying out the printed pages of a guide on a desk" width="2000" height="1333" loading="lazy" decoding="async"></picture></div>
-      <div class="ftext">
-        <span class="eyebrow">Plan and brand</span>
-        <h3>Guides and lead magnets, designed for you.</h3>
-        <ul class="jlist"><li><b>PDF building</b><span>Guides and lead magnets designed for you.</span></li></ul>
-      </div>
-    </div>
-    <div class="frow">
-      <div class="fmedia"><picture><source type="image/webp" srcset="assets/flowly-webinar-1200.webp 1200w"><img src="assets/flowly-webinar-1200.jpg" srcset="assets/flowly-webinar-1200.jpg 1200w, assets/flowly-webinar-2000.jpg 2000w" sizes="(max-width: 960px) 92vw, 600px" alt="A coach presenting a live online webinar to camera from a bright studio" width="2000" height="1333" loading="lazy" decoding="async"></picture></div>
-      <div class="ftext">
-        <span class="eyebrow">Build and launch</span>
-        <h3>Webinars that bring people closer to booking.</h3>
-        <ul class="jlist"><li><b>Webinars</b><span>Webinar pages and funnels, set up and run.</span></li></ul>
-      </div>
-    </div>
-    <div class="frow flip">
-      <div class="fmedia"><picture><source type="image/webp" srcset="assets/flowly-quiz-1200.webp 1200w"><img src="assets/flowly-quiz-1200.jpg" srcset="assets/flowly-quiz-1200.jpg 1200w, assets/flowly-quiz-2000.jpg 2000w" sizes="(max-width: 960px) 92vw, 600px" alt="A woman answering a short quiz on her phone while sitting on a sofa" width="2000" height="1333" loading="lazy" decoding="async"></picture></div>
-      <div class="ftext">
-        <span class="eyebrow">Build and launch</span>
-        <h3>Quizzes your audience actually wants to take.</h3>
-        <ul class="jlist"><li><b>Quiz funnels</b><span>Quizzes that match each person to the right offer.</span></li></ul>
-      </div>
-    </div>
-    <div class="frow">
-      <div class="fmedia"><picture><source type="image/webp" srcset="assets/flowly-video-1200.webp 1200w"><img src="assets/flowly-video-1200.jpg" srcset="assets/flowly-video-1200.jpg 1200w, assets/flowly-video-2000.jpg 2000w" sizes="(max-width: 960px) 92vw, 600px" alt="A video editor cutting a coach&#39;s talking-head video on an editing timeline" width="2000" height="1500" loading="lazy" decoding="async"></picture></div>
-      <div class="ftext">
-        <span class="eyebrow">Build and launch</span>
-        <h3>Your videos, cut and polished.</h3>
-        <ul class="jlist"><li><b>Video editing</b><span>Your videos cut and polished for ads and pages.</span></li></ul>
-      </div>
-    </div>
-    <div class="frow flip">
-      <div class="fmedia"><picture><source type="image/webp" srcset="assets/flowly-ads-1200.webp 1200w"><img src="assets/flowly-ads-1200.jpg" srcset="assets/flowly-ads-1200.jpg 1200w, assets/flowly-ads-2000.jpg 2000w" sizes="(max-width: 960px) 92vw, 600px" alt="A marketer reviewing social media ad creatives on a monitor and phone" width="2000" height="1500" loading="lazy" decoding="async"></picture></div>
-      <div class="ftext">
-        <span class="eyebrow">Run and improve</span>
-        <h3>Ads that reach the right people.</h3>
-        <ul class="jlist"><li><b>Ads</b><span>Campaigns set up and managed for you.</span></li></ul>
-      </div>
-    </div>
-    <div class="frow">
-      <div class="fmedia"><picture><source type="image/webp" srcset="assets/flowly-publishing-1200.webp 1200w"><img src="assets/flowly-publishing-1200.jpg" srcset="assets/flowly-publishing-1200.jpg 1200w, assets/flowly-publishing-2000.jpg 2000w" sizes="(max-width: 960px) 92vw, 600px" alt="A social media manager scheduling posts from a content calendar on a laptop and phone" width="2000" height="1500" loading="lazy" decoding="async"></picture></div>
-      <div class="ftext">
-        <span class="eyebrow">Run and improve</span>
-        <h3>Everything kept live and up to date.</h3>
-        <ul class="jlist"><li><b>Publishing and managing</b><span>Pages, content, and campaigns kept live and up to date.</span></li><li><b>CRO and funnel optimization</b><span>Conversion rate optimization, so more visitors become leads and calls.</span></li></ul>
-      </div>
-    </div>
+    <div class="pillars">
+      <article class="pillar">
+        <div class="pmedia"><picture><source type="image/webp" srcset="assets/flowly-quiz-1200.webp 1200w"><img src="assets/flowly-quiz-1200.jpg" srcset="assets/flowly-quiz-1200.jpg 1200w, assets/flowly-quiz-2000.jpg 2000w" sizes="(max-width: 960px) 92vw, 360px" alt="A woman answering a short quiz on her phone while sitting on a sofa" width="2000" height="1333" loading="lazy" decoding="async"></picture></div>
+        <div class="pbody">
+          <span class="eyebrow">Plan and build</span>
+          <h3>1. The Quiz Funnel (Plan &amp; Build)</h3>
+          <p>We study your method, write the quiz and pages in your voice, and build the whole flow on FlowlyOS so people self-qualify before they ever see your calendar.</p>
+        </div>
+      </article>
+      <article class="pillar">
+        <div class="pmedia pmedia-follow" role="img" aria-label="Example email and SMS follow-up after a quiz result">
+          <div class="follow-msg"><small>Email, day 0</small><b>Here is your result, and what to do next.</b></div>
+          <div class="follow-msg sms"><small>SMS, day 1</small><b>Want to talk it through? Pick a time here.</b></div>
+          <div class="follow-msg"><small>Email, day 3</small><b>A quick story from someone like you.</b></div>
+        </div>
+        <div class="pbody">
+          <span class="eyebrow">Convert</span>
+          <h3>2. The Follow-Up (Convert)</h3>
+          <p>Each quiz result triggers its own email and SMS sequence that sounds like a note from you, warming up people who aren't ready on day one.</p>
+        </div>
+      </article>
+      <article class="pillar">
+        <div class="pmedia"><picture><source type="image/webp" srcset="assets/flowly-ads-1200.webp 1200w"><img src="assets/flowly-ads-1200.jpg" srcset="assets/flowly-ads-1200.jpg 1200w, assets/flowly-ads-2000.jpg 2000w" sizes="(max-width: 960px) 92vw, 360px" alt="A marketer reviewing social media ad creatives on a monitor and phone" width="2000" height="1500" loading="lazy" decoding="async"></picture></div>
+        <div class="pbody">
+          <span class="eyebrow">Scale</span>
+          <h3>3. Traffic &amp; Monthly CRO (Scale)</h3>
+          <p>We run your ads, edit the ad videos, track every click to a booked call, and test headlines and questions every month so cost per call drops over time.</p>
+        </div>
+      </article>
     </div>
     <div class="cta-row"><div class="cta-stack mid">
       <a class="btn btn-primary btn-lg" href="#quiz" data-cta="services">See If You Qualify <svg class="ic"><use href="#i-arrow"/></svg></a>
@@ -1019,6 +1031,7 @@ label.check.bad{border-color:#DC2626;box-shadow:0 0 0 4px #FEE2E2}
         </div>
       </div>
     </div>
+    <p class="capnote">We only onboard 3 new done-for-you practices per month, because the same senior team that builds your funnel is the team that runs and optimizes it every month.</p>
   </div>
 </section>
 
@@ -1073,6 +1086,7 @@ label.check.bad{border-color:#DC2626;box-shadow:0 0 0 4px #FEE2E2}
         </ul>
       </div>
     </div>
+    <p class="because who-because">Why the $15k+ floor? Because a done-for-you funnel and paid ads only pay back fast when you already have a proven high-ticket offer that converts on calls.</p>
   </div>
 </section>
 
@@ -1124,6 +1138,7 @@ label.check.bad{border-color:#DC2626;box-shadow:0 0 0 4px #FEE2E2}
       <span class="gseal" aria-hidden="true"><svg class="ic"><use href="#i-shield"/></svg></span>
       <span class="eyebrow">Our guarantee</span>
       <h2>Profitable results in the first 2 months.</h2>
+      <p class="because">We can commit to that because we only take practices with a proven offer, agree on clear numbers before work starts, and optimize the funnel every single week after launch.</p>
     </div>
     <div class="sec-head center" style="margin-top:48px">
       <span class="eyebrow">Our commitment</span>
@@ -1151,7 +1166,7 @@ label.check.bad{border-color:#DC2626;box-shadow:0 0 0 4px #FEE2E2}
       <details><summary>What if I want to cancel?</summary><p>You can cancel any time. Your funnels, list, and data stay yours. And you pay nothing until we agree on scope together.</p></details>
       <details><summary>How is this different from an agency?</summary><p>Most agencies send reports and use many tools. We become your marketing team. We build on FlowlyOS, our own platform, and the same team plans, builds, and improves your marketing.</p></details>
       <details><summary>Do I have to move off my current tools?</summary><p>We build on FlowlyOS. If you run things on GoHighLevel or other tools today, we look at what you have and agree on the move with you.</p></details>
-      <details><summary>Do you only build quiz funnels?</summary><p>No. Quiz funnels are one part of the work. We also handle webinars, PDF building, branding, ads, ad copy, video editing, publishing, managing, conversion rate optimization (CRO), and funnel optimization.</p></details>
+      <details><summary>Do you only build quiz funnels?</summary><p>The quiz funnel is the front door. We also write the follow-up, run the ads, edit the ad videos, track every click to a booked call, and test the funnel every month. It is one system, not a menu of extras.</p></details>
       <details><summary>How fast can we launch?</summary><p>We give you a clear timeline once we agree on scope.</p></details>
       <details><summary>Do I own my brand, list, and clients?</summary><p>Yes. You keep 100% of all three.</p></details>
     </div>
@@ -1165,6 +1180,7 @@ label.check.bad{border-color:#DC2626;box-shadow:0 0 0 4px #FEE2E2}
     <p>Answer four quick questions. If it looks like a fit, you can pick a time to talk.</p>
     <a class="btn btn-primary btn-lg" href="#quiz" data-cta="closing">See If You Qualify <svg class="ic"><use href="#i-arrow"/></svg></a>
     <div class="cta-note">Built for established coaches and therapists doing $15k+ a month.</div>
+    <p class="capnote">We only onboard 3 new done-for-you practices per month, because the same senior team that builds your funnel is the team that runs and optimizes it every month.</p>
     <ul class="tstrip" aria-label="Why FlowlyOS">
       <li><svg class="ic"><use href="#i-shield"/></svg>Done for you, built and run by our team</li>
       <li><svg class="ic"><use href="#i-check"/></svg>You keep your brand, list, and clients</li>
@@ -1179,7 +1195,7 @@ label.check.bad{border-color:#DC2626;box-shadow:0 0 0 4px #FEE2E2}
   <div class="wrap">
     <div class="foot">
       <div class="logo-w"><img src="assets/flowlyos-logo.png" alt="FlowlyOS" width="112" height="32"></div>
-      <ul><li><a href="mailto:info@flowlyos.com">info@flowlyos.com</a></li><li><a href="https://flowlyos.com">flowlyos.com</a></li><li><a href="https://www.flowlyos.com/privacy" data-privacy>Privacy Policy</a></li></ul>
+      <ul><li><a href="mailto:admin@flowlyos.com">admin@flowlyos.com</a></li><li><a href="https://flowlyos.com">flowlyos.com</a></li><li><a href="https://www.flowlyos.com/privacy" data-privacy>Privacy Policy</a></li></ul>
     </div>
     <div class="copy">&copy; <span id="yr">2026</span> FlowlyOS. All rights reserved.</div>
   </div>
@@ -1197,7 +1213,7 @@ var CONFIG = {
   META_PIXEL_ID: "",            /* e.g. "123456789012345" */
   POSTHOG_KEY: "",              /* e.g. "phc_xxx" (optional POSTHOG_HOST for EU) */
   GA4_ID: "",                   /* e.g. "G-XXXXXXXXXX" */
-  EMAIL: "info@flowlyos.com",
+  EMAIL: "admin@flowlyos.com",
   SHOW_PLACEHOLDERS: false       /* set false to hide the founder photo and Marisa quote placeholders */
 };
 /* ============================================================ */
